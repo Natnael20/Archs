@@ -429,6 +429,96 @@ body, html {
     margin-top: 2%;
     color: var(--lighter-black);
 }
+
+.price-container {
+    margin-top: 5%;
+    min-width: 300px;
+}
+
+.price-container .row > .col-lg-4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.price-intro {
+    text-align: center;
+}
+
+.price-card {
+    text-align: center;
+    position: relative;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    padding: 50px 70px;
+}
+
+.price-card h3 {
+    font-size: 1.75rem;
+}
+
+.price-card h2 span:nth-child(1) {
+    position: absolute;
+    top: 40px;
+    left: 70px;
+    font-size: 1rem;
+}
+
+.price-card h2 span:nth-child(2) {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.price-card h2 span:nth-child(3) {
+    font-size: .9rem;
+}
+
+.enterprise h2 span:nth-child(1) {
+    position: absolute;
+    top: 40px;
+    left: 60px;
+}
+
+.price-card p {
+    color: var(--lighter-black);
+    margin-top: 5%;
+}
+
+.price-card ul li {
+    text-align: left !important;
+    line-height: 1.5;
+}
+
+/* Strike through the 4th item */
+.standard .check-list li:nth-child(4),
+.standard .check-list li:nth-child(5),
+.professional .check-list li:nth-child(5) {
+    text-decoration: line-through;
+    color: #6c757d !important;
+    font-weight: lighter;
+    /* optional: gray text */
+}
+
+/* Change the checkmark color for the 4th item */
+.standard .check-list li:nth-child(4)::before,
+.standard li:nth-child(5)::before,
+.professional .check-list li:nth-child(5)::before {
+    color: #6c757d !important;
+    /* gray checkmark */
+}
+
+.price-card .btn {
+    width: 100%;
+    background-color: var(--primary);
+    color: var(--light);
+    border-radius: 0;
+    border: 2px solid var(--primary);
+}
+
+.price-card .btn:hover {
+    background-color: transparent;
+    color:var(--dark)
+}
+
 /*effects*/
 .top {
     opacity: 0;
