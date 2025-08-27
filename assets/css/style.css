@@ -201,11 +201,6 @@ body, html {
 
 }
 
-/* On hover: show dropdown smoothly */
-.nav-item .dropdown-menu {
-    
-}
-
 /* Show dropdown on hover */
 .nav-item.dropdown:hover .dropdown-menu {
     opacity: 1;
@@ -266,7 +261,21 @@ body, html {
     margin-left: 5%;
 }
 
+.design-container {
+    margin-top: 5%;
+}
 
+.structure, .architecture, .design {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    padding: 20px 20px;
+}
+
+
+.structure p, .architecture p, .design p {
+    color: var(--lighter-black);
+}
 
 
 
