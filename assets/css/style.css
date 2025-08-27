@@ -277,7 +277,77 @@ body, html {
     color: var(--lighter-black);
 }
 
+.about-container {
+    margin-top: 5%;
+}
 
+.about-info {
+    text-align: left;
+    width: 100%;
+}
+
+.about-wrapper {
+    width: 80%;
+    float: right;
+}
+
+.about-wrapper h3 {
+    font-size: 30px;
+    font-weight: bold;
+    color: #000;
+}
+
+.about-wrapper p {
+    color:var(--lighter-black)
+}
+
+.content-title {
+    color: var(--primary);
+    text-align: center;
+    font-size: .8rem;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.check-list {
+    list-style: none;       /* remove default bullets */
+    padding: 0;
+    margin: 0;
+}
+
+.check-list li {
+    position: relative;
+    padding-left: 25px;     /* space for checkmark */
+    margin-bottom: 8px;
+    font-size: 1rem;
+    color: var(--lighter-black);
+}
+
+.check-list li::before {
+    content: "\2713";       /* Unicode ✔ */
+    position: absolute;
+    left: 0;
+    color: green;          /* change color if needed */
+    font-weight: bold;
+}
+
+.about-wrapper .btn {
+    background-color: var(--primary);
+    width: 40%;
+    height: 3rem;
+    color: var(--light);
+    font-weight: 400;
+    border: 2px solid var(--primary);
+}
+
+.about-wrapper .btn:hover {
+    background-color: transparent;
+    color: var(--dark);
+}
+
+.about-wrapper .btn:visited {
+    color: var(--primary);
+}
 
 
 
