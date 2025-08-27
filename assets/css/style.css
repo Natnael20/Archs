@@ -458,8 +458,8 @@ body, html {
 
 .price-card h2 span:nth-child(1) {
     position: absolute;
-    top: 40px;
-    left: 70px;
+    top: 90px;
+    left: 130px;
     font-size: 1rem;
 }
 
@@ -474,8 +474,8 @@ body, html {
 
 .enterprise h2 span:nth-child(1) {
     position: absolute;
-    top: 40px;
-    left: 60px;
+    top: 90px;
+    left: 120px;
 }
 
 .price-card p {
@@ -516,7 +516,12 @@ body, html {
 
 .price-card .btn:hover {
     background-color: transparent;
-    color:var(--dark)
+    color:var(--dark);
+}
+
+.FAQ-container {
+    margin-top: 5%;
+    min-width: 200px;
 }
 
 /*effects*/
