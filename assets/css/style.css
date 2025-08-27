@@ -524,6 +524,49 @@ body, html {
     min-width: 200px;
 }
 
+.project-container {
+    margin-top: 10%;
+    min-width: 300px;
+}
+
+.project-intro {
+    text-align: center;
+}
+
+.project-intro h3 {
+    font-size: 30px;
+    font-weight: bold;
+    color: #000;
+}
+
+.project-intro p {
+    color: var(--lighter-black);
+    margin-top: 1%;
+}
+
+.project-img {
+    overflow: hidden; /* prevent image from overflowing container */
+}
+
+.project-img img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.5s ease; /* smooth zoom */
+}
+
+.project-img:hover img {
+    transform: scale(1.1); /* zoom in 10% */
+}
+
+.project-info {
+    line-height: 1;
+}
+
+.project-info span {
+    color: var(--lighter-black);
+}
+
 /*effects*/
 .top {
     opacity: 0;
