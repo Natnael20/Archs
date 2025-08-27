@@ -567,6 +567,53 @@ body, html {
     color: var(--lighter-black);
 }
 
+.news-container {
+    margin-top: 5%;
+    min-width: 300px;
+}
+
+.news-intro {
+    text-align: center;
+}
+
+.news-intro h3 {
+    font-size: 30px;
+    font-weight: bold;
+    color: #000;
+}
+
+.blog-img {
+    overflow: hidden; /* prevent image from overflowing container */
+}
+
+.blog-img img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.5s ease; /* smooth zoom */
+}
+
+.blog-img:hover img {
+    transform: scale(1.1); /* zoom in 10% */
+}
+.news-container .btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid var(--primary);
+    width: 30%;
+    margin: 5% auto;
+    background-color: var(--primary);
+    color: var(--light);
+    border-radius: 0;
+    
+}
+
+.news-container .btn:hover {
+    background-color: transparent;
+    color: var(--dark);
+}
+
 /*effects*/
 .top {
     opacity: 0;
