@@ -614,6 +614,37 @@ body, html {
     color: var(--dark);
 }
 
+.service-container {
+    margin-top: 10%;
+    min-width: 300px;
+}
+
+.service-intro {
+    text-align: center;
+}
+
+.service-intro h3 {
+    font-size: 30px;
+    font-weight: bold;
+    color: #000;
+}
+
+.service-intro p, .service-info p  {
+    color: var(--lighter-black);
+    margin-top: 1%;
+}
+
+.service-info h5 {
+    font-weight: 700;
+}
+
+.service-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
 /*effects*/
 .top {
     opacity: 0;
