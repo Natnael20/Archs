@@ -159,6 +159,61 @@ body, html {
     transition: all .5s ease-in-out;
 }
 
+/* Dropdown container */
+.nav-item.dropdown {
+    position: relative;
+}
+
+/* Hidden by default */
+.nav-item .dropdown-menu {
+    position: absolute;
+    top: 100%; /* start just below parent */
+    left: 0;
+    padding: 10px 0;
+    list-style: none;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px); /* start lower */
+    transition: all .8s ease-in-out; /* smooth */
+    min-width: 180px;
+    border-radius: 5px;
+    z-index: 1000;
+    display: block !important; /* keep it always in the flow for animation */
+}
+
+/* Dropdown items */
+.nav-item .dropdown-menu li {
+    padding: 5px 20px;
+}
+
+.nav-item .dropdown-menu li a {
+    text-decoration: none;
+    display: block;
+    color: var(--lighter-black);
+    line-height: 2;
+    font-size: 0.9rem;
+    transition: color .8s ease-in-out;
+}
+
+.nav-item .dropdown-menu li a:hover {
+    color: var(--dark);
+    transition: color .8s ease-in-out;
+
+}
+
+/* On hover: show dropdown smoothly */
+.nav-item .dropdown-menu {
+    
+}
+
+/* Show dropdown on hover */
+.nav-item.dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+
 .header-intro {
     position: absolute;
     top: 50%;
