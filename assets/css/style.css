@@ -85,7 +85,7 @@ body, html {
     position: fixed;
     width: 100%;
     top: 60px;
-    margin: 0 -11px;
+    margin: 0 -12px;
     padding: 10px; /* default padding */
     background-color: transparent;
     transition: all 1s ease; /* smooth transition */
@@ -349,10 +349,86 @@ body, html {
     color: var(--primary);
 }
 
+.team-container {
+    margin-top: 10%;
+    min-width: 300px;
+}
 
+.team-intro {
+    text-align: center;
+}
 
+.team-intro h3 {
+    font-size: 30px;
+    font-weight: bold;
+    color: #000;
+}
 
+.team-intro p {
+    color: var(--lighter-black);
+}
 
+.employee-img {
+    position: relative;
+    overflow: hidden;
+}
+
+.employee-img img {
+    width: 100%;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.employee-img:hover img {
+    transform: scale(1.05); /* optional zoom effect */
+}
+
+/* Social media container */
+.employee-img .social-media {
+    position: absolute;
+    bottom: -50px; /* hide below image initially */
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    background-color: var(--primary);
+    padding: 10px 0;
+    opacity: 0;
+    transition: all 0.4s ease;
+}
+
+/* Social media links */
+.employee-img .social-media a {
+    color: var(--light);
+    font-size: 1.2rem;
+    transition: color 0.3s;
+}
+
+.employee-img .social-media a:hover {
+    color: #fff; /* optional hover effect */
+}
+
+/* Show on hover */
+.employee-img:hover .social-media {
+    bottom: 0;   /* slide up */
+    opacity: 1;  /* fade in */
+}
+
+.employee-info h6 {
+    font-weight: 700;
+}
+
+.employee-expertise {
+    color: var(--primary);
+    font-size: .9rem;
+    font-weight: 500;
+}
+
+.employee-info p {
+    margin-top: 2%;
+    color: var(--lighter-black);
+}
 /*effects*/
 .top {
     opacity: 0;
