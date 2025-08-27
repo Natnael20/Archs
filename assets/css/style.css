@@ -645,6 +645,92 @@ body, html {
     gap: 20px;
 }
 
+.contact-container {
+    margin-top: 10%;
+    min-width: 300px;
+    background-color: #f8f9fa !important;
+    height: 100vh;
+    padding: 30px 30px;
+}
+
+.contact-intro {
+    text-align: center;
+}
+.contact-intro h3 {
+    font-size: 30px;
+    font-weight: bold;
+    color: #000;
+}
+
+.contact-intro p  {
+    color: var(--lighter-black);
+    margin-top: 1%;
+}
+
+.form-container {
+    width: 100%;
+    margin: 40px auto;
+    background-color: var(--light, #f9f9f9);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.map iframe {
+    width: 100%;
+    height: 95vh;
+}
+
+.form-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-container label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: var(--lighter-black);
+}
+
+.form-container input,
+.form-container textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border 0.3s ease;
+}
+
+.form-container input:focus,
+.form-container textarea:focus {
+    border-color: var(--primary);
+    outline: none;
+}
+
+.form-container .btn {
+    background: var(--primary);
+    color: #fff;
+    padding: 12px;
+    width: 40%;
+    font-size: 1rem;
+    border: 1px solid var(--primary);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.form-container .btn:hover {
+    background: var(--light);
+    color: var(--dark);
+}
+
+@media (max-width: 768px) {
+    .form-container .btn {
+        width: auto;
+    }
+}
 /*effects*/
 .top {
     opacity: 0;
@@ -672,7 +758,7 @@ body, html {
     /* Initially set opacity to 0 */
     transition: all 1.5s ease-in-out;
     filter: blur(5px);
-    transform: translateY(100px);
+    transform: translateY(-100px);
     /* Apply translation */
 }
 
