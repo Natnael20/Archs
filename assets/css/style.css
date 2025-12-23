@@ -40,9 +40,8 @@ body, html {
         display: none;
     }
 }
-
 .social-media a {
-    padding: 10px 5px;
+    padding: 10px 15px;
     text-decoration: none;
     color: var(--light);
     font-size: .8rem;
@@ -227,7 +226,7 @@ body, html {
 }
 
 .header-info h1 {
-    font-size: 6rem;
+    font-size: clamp(2.5rem, 8vw, 6rem);
     font-weight: 800;
     text-transform: uppercase;
 }
@@ -657,7 +656,6 @@ body, html {
     margin-top: 10%;
     min-width: 300px;
     background-color: #f8f9fa !important;
-    height: 100vh;
     padding: 30px 30px;
 }
 
@@ -740,8 +738,7 @@ body, html {
     }
 }
 .footer-container {
-    margin-top: 20%;
-    height: 80vh;
+    margin-top: 10%;
 }
 
 .contact-section a {
