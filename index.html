@@ -14,30 +14,30 @@
 
 <body>
     <header class="container-fluid background-container">
-        <section class="container contact-info " id="home">
-            <div class="social-media left">
-                <a href="https://www.facebook.com/yourpage" target="_blank" rel="noopener" title="facebook">
+        <section class="container contact-info d-md-flex d-none justify-content-between align-items-center flex-wrap p-1 px-1" id="home">
+            <div class="social-media left p-1 px-2 text-light text-decoration-none ">
+                <a class="p-1 px-2 text-light text-decoration-none" href="https://www.facebook.com/yourpage" target="_blank" rel="noopener" title="facebook">
                     <i class="fab fa-facebook-f"></i>
                 </a>
-                <a href="https://twitter.com/yourprofile" target="_blank" rel="noopener" title="twitter">
+                <a class="p-1 px-2 text-light text-decoration-none" href="https://twitter.com/yourprofile" target="_blank" rel="noopener" title="twitter">
                     <i class="fab fa-twitter"></i>
                 </a>
-                <a href="https://www.instagram.com/yourprofile" target="_blank" rel="noopener" title="instagram">
+                <a class="p-1 px-2 text-light text-decoration-none" href="https://www.instagram.com/yourprofile" target="_blank" rel="noopener" title="instagram">
                     <i class="fab fa-instagram"></i>
                 </a>
-                <a href="https://www.linkedin.com/in/yourprofile" target="_blank" rel="noopener" title="linkedin">
+                <a class="p-1 px-2 text-light text-decoration-none" href="https://www.linkedin.com/in/yourprofile" target="_blank" rel="noopener" title="linkedin">
                     <i class="fab fa-linkedin-in"></i>
                 </a>
             </div>
-            <div class="direct-contact right">
+            <div class="direct-contact right d-flex justify-content-between align-items-center flex-wrap p-1 px-1 gap-5">
                 <div class="email">
-                    <a href="mailto:youremail@example.com">
-                        <i class="fas fa-envelope"></i> youremail@example.com
+                    <a href="mailto:youremail@example.com" class="p-0 px-2 text-decoration-none text-light">
+                        <i class="fas fa-envelope p-0 px-2 text-decoration-none text-light"></i> youremail@example.com
                     </a>
                 </div>
                 <div class="phone">
-                    <a href="tel:+1234567890">
-                        <i class="fas fa-phone"></i> +1 (234) 567-890
+                    <a href="tel:+1234567890" class="p-0 px-2 text-decoration-none text-light">
+                        <i class="fas fa-phone p-0 px-2  text-light"></i> +1 (234) 567-890
                     </a>
                 </div>
             </div>
@@ -45,51 +45,51 @@
 
         <nav class="navbar navbar-expand-sm top">
             <div class="container">
-                <a class="navbar-brand" href="#">
-                    <span>Archs</span>
+                <a class="navbar-brand text-light fw-bold text-uppercase" href="#">
+                    <span style="font-size: 1.5rem;">Archs</span>
                 </a>
-                <button class="navbar-toggler" title="menu" type="button" data-bs-toggle="collapse"
+                <button class="navbar-toggler " title="menu" type="button" data-bs-toggle="collapse"
                     data-bs-target="#collapsibleNavbar">
-                    <span class="navbar-toggler-icon"></span>
+                    <span class="navbar-toggler-icon border border-0"></span>
                 </button>
-                <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                <div class="collapse navbar-collapse text-center justify-content-md-end align-items-center" id="collapsibleNavbar">
                     <ul class="navbar-nav text-center">
                         <li class="nav-item">
-                            <a class="nav-link" href="#home">Home</a>
+                            <a class="nav-link text-light opacity-75" href="#home">Home</a>
                         </li>
                         <li class="nav-item dropdown">
-                            <a class="nav-link" href="#about">About Us</a>
-                            <ul class="dropdown-menu">
-                                <li><a href="#team">Our Team</a></li>
-                                <li><a href="#price">Our Pricing</a></li>
-                                <li><a href="#FAQ">Our FAQ</a></li>
+                            <a class="nav-link text-light opacity-75" href="#about">About Us</a>
+                            <ul class="dropdown-menu position-absolute top-100 start-0 p-1 list-unstyled rounded-3 z-3 d-block ">
+                                <li class="p-1 px-3"><a class="text-decoration-none" href="#team">Our Team</a></li>
+                                <li class="p-1 px-3"><a class="text-decoration-none" href="#price">Our Pricing</a></li>
+                                <li class="p-1 px-3"><a class="text-decoration-none" href="#FAQ">Our FAQ</a></li>
                             </ul>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#project">Project</a>
+                            <a class="nav-link text-light opacity-75" href="#project">Project</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#news">News</a>
+                            <a class="nav-link text-light opacity-75" href="#news">News</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#service">Service</a>
+                            <a class="nav-link text-light opacity-75" href="#service">Service</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#contact">Contact</a>
+                            <a class="nav-link text-light opacity-75" href="#contact">Contact</a>
                         </li>
                     </ul>
                 </div>
             </div>
         </nav>
 
-        <div class="container header-intro">
-            <div class="play-video top">
-                <button class="btn" title="play video">
+        <div class="container header-intro position-absolute top-50 start-50 translate-middle text-center">
+            <div class="play-video top position-relative mx-auto mt-5">
+                <button class="btn w-100 h-100 border border-0 rounded-pill d-flex justify-content-center align-items-center text-light" title="play video">
                     <i class="fas fa-play"></i>
                 </button>
             </div>
-            <div class="header-info bottom">
-                <h1>Interior Design</h1>
+            <div class="header-info bottom text-light">
+                <h1 class="text-uppercase fw-bolder display-1">Interior Design</h1>
                 <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam molestiae ipsam, atque.</p>
             </div>
         </div>
@@ -101,7 +101,7 @@
         <div class="container design-container">
             <div class="row">
                 <div class="col-lg-4 col-sm-6 col-md-6 mt-3 left">
-                    <div class="structure">
+                    <div class="structure d-flex justify-content-around gap-3 p-3 px-3">
                         <div class="window-icon icon">
                             <img width="30" height="30" src="https://img.icons8.com/windows/32/open-window.png"
                                 alt="open-window" />
@@ -114,7 +114,7 @@
                     </div>
                 </div>
                 <div class="col-lg-4 col-sm-6 col-md-6 mt-3 bottom">
-                    <div class="architecture">
+                    <div class="architecture d-flex justify-content-around gap-3 p-3 px-3">
                         <div class="soffa-icon icon">
                             <img width="30" height="30" src="https://img.icons8.com/ios/50/sofa.png" alt="sofa" />
                         </div>
@@ -126,7 +126,7 @@
                     </div>
                 </div>
                 <div class="col-lg-4 col-sm-6 col-md-6 mt-3 right">
-                    <div class="design">
+                    <div class="design d-flex justify-content-around gap-3 p-3 px-3">
                         <div class="pool-icon icon">
                             <img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/light-on--v2.png"
                                 alt="light-on--v2" />
@@ -150,21 +150,21 @@
                         class="img-fluid">
                 </div>
                 <div class="col-lg-5 col-sm-12 col-md-12 mt-3 right">
-                    <div class="about-info">
-                        <div class="about-wrapper">
-                            <span class="content-title">Learn To Know</span>
-                            <h3 class="mt-3">About Us</h3>
+                    <div class="about-info ">
+                        <div class="about-wrapper w-75 ">
+                            <span class="content-title text-center text-uppercase fw-bold">Learn To Know</span>
+                            <h3 class="mt-3 text-dark fw-bold">About Us</h3>
                             <p class="mt-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cupiditate fuga
                                 ipsum commodi aliquid aspernatur reiciendis enim cum voluptas id itaque, asperiores
                                 modi, voluptatibus sed voluptate nulla et ratione aliquam! Quaerat.
                             </p>
-                            <ul class="check-list mt-3">
+                            <ul class="check-list mt-3 list-unstyled px-0 mx-0">
                                 <li>Asperiores modi sed</li>
                                 <li>Enim cum voluptas</li>
                                 <li>Commodi aliquid aspernatur</li>
                                 <li>Cupiditate fuga ipsum commodi</li>
                             </ul>
-                            <button class="btn mt-5">Read More</button>
+                            <button class="btn mt-5 w-50 min-vw-auto p-2 text-light fw-bold">Read More</button>
                         </div>
                     </div>
                 </div>
@@ -173,11 +173,11 @@
 
         <!--team container-->
         <section class="container team-container" id="team">
-            <div class="team-intro">
+            <div class="team-intro text-center">
                 <span class="content-title">
                     Meet Our Team
                 </span>
-                <h3>Our Team</h3>
+                <h3 class="fw-bold">Our Team</h3>
                 <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi, explicabo, quasi. Magni deserunt
                     sunt labore.
                 </p>
@@ -186,10 +186,10 @@
                 <div class="col-lg-4 col-sm-6 col-md-6 mt-5 left">
                     <div class="employee">
                         <div class="employee-contact">
-                            <div class="employee-img">
+                            <div class="employee-img position-relative overflow-hidden">
                                 <img src="https://preview.colorlib.com/theme/archs/images/person_1.jpg" alt=""
                                     class="img-fluid">
-                                <div class="social-media">
+                                <div class="social-media position-absolute top-75 start-0 w-100 min-vw-auto d-flex justify-content-center gap-3 p-2 px-0 ">
                                     <a href="https://www.facebook.com" target="_blank" rel="noopener" title="facebook">
                                         <i class="fab fa-facebook-f"></i>
                                     </a>
@@ -206,7 +206,7 @@
                         <div class="employee-info mt-3">
                             <h6>Cloe Marena</h6>
                             <span class="employee-expertise">Architect</span>
-                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum excepturi corporis
+                            <p class="mt-2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum excepturi corporis
                                 qui
                                 doloribus perspiciatis ipsa modi accusantium repellat.</p>
                         </div>
@@ -215,10 +215,10 @@
                 <div class="col-lg-4 col-sm-6 col-md-6 mt-5 bottom">
                     <div class="employee">
                         <div class="employee-contact">
-                            <div class="employee-img">
+                            <div class="employee-img position-relative overflow-hidden">
                                 <img src="https://preview.colorlib.com/theme/archs/images/person_2.jpg" alt=""
                                     class="img-fluid">
-                                <div class="social-media">
+                                <div class="social-media position-absolute top-75 start-0 w-100 min-vw-auto d-flex justify-content-center gap-3 p-2 px-0">
                                     <a href="https://www.facebook.com" target="_blank" rel="noopener" title="facebook">
                                         <i class="fab fa-facebook-f"></i>
                                     </a>
@@ -235,7 +235,7 @@
                         <div class="employee-info mt-3">
                             <h6>John Rooster</h6>
                             <span class="employee-expertise">Designer</span>
-                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum excepturi corporis
+                            <p class="mt-2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum excepturi corporis
                                 qui
                                 doloribus perspiciatis ipsa modi accusantium repellat.</p>
                         </div>
@@ -244,10 +244,10 @@
                 <div class="col-lg-4 col-sm-6 col-md-6 mt-5 right">
                     <div class="employee">
                         <div class="employee-contact">
-                            <div class="employee-img">
+                            <div class="employee-img position-relative overflow-hidden">
                                 <img src="https://preview.colorlib.com/theme/archs/images/person_3.jpg" alt=""
                                     class="img-fluid">
-                                <div class="social-media">
+                                <div class="social-media position-absolute top-75 start-0 w-100 min-vw-auto d-flex justify-content-center gap-3 p-2 px-0">
                                     <a href="https://www.facebook.com" target="_blank" rel="noopener" title="facebook">
                                         <i class="fab fa-facebook-f"></i>
                                     </a>
@@ -264,7 +264,7 @@
                         <div class="employee-info mt-3">
                             <h6>Will Turner</h6>
                             <span class="employee-expertise">Designer</span>
-                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum excepturi corporis
+                            <p class="mt-2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum excepturi corporis
                                 qui
                                 doloribus perspiciatis ipsa modi accusantium repellat.</p>
                         </div>
@@ -273,10 +273,10 @@
                 <div class="col-lg-4 col-sm-6 col-md-6 mt-5 left">
                     <div class="employee">
                         <div class="employee-contact">
-                            <div class="employee-img">
+                            <div class="employee-img position-relative overflow-hidden">
                                 <img src="https://preview.colorlib.com/theme/archs/images/person_4.jpg" alt=""
                                     class="img-fluid">
-                                <div class="social-media">
+                                <div class="social-media position-absolute top-75 start-0 w-100 min-vw-auto d-flex justify-content-center gap-3 p-2 px-0">
                                     <a href="https://www.facebook.com" target="_blank" rel="noopener" title="facebook">
                                         <i class="fab fa-facebook-f"></i>
                                     </a>
@@ -293,7 +293,7 @@
                         <div class="employee-info mt-3">
                             <h6>Will Turner</h6>
                             <span class="employee-expertise">Designer</span>
-                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum excepturi corporis
+                            <p class="mt-2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum excepturi corporis
                                 qui
                                 doloribus perspiciatis ipsa modi accusantium repellat.</p>
                         </div>
@@ -302,10 +302,10 @@
                 <div class="col-lg-4 col-sm-6 col-md-6 mt-5 top">
                     <div class="employee">
                         <div class="employee-contact">
-                            <div class="employee-img">
+                            <div class="employee-img position-relative overflow-hidden">
                                 <img src="https://preview.colorlib.com/theme/archs/images/person_5.jpg" alt=""
                                     class="img-fluid">
-                                <div class="social-media">
+                                <div class="social-media position-absolute top-75 start-0 w-100 min-vw-auto d-flex justify-content-center gap-3 p-2 px-0">
                                     <a href="https://www.facebook.com" target="_blank" rel="noopener" title="facebook">
                                         <i class="fab fa-facebook-f"></i>
                                     </a>
@@ -322,7 +322,7 @@
                         <div class="employee-info mt-3">
                             <h6>George Brook</h6>
                             <span class="employee-expertise">Architect</span>
-                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum excepturi corporis
+                            <p class="mt-2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum excepturi corporis
                                 qui
                                 doloribus perspiciatis ipsa modi accusantium repellat.</p>
                         </div>
@@ -331,10 +331,10 @@
                 <div class="col-lg-4 col-sm-6 col-md-6 mt-5 right">
                     <div class="employee">
                         <div class="employee-contact">
-                            <div class="employee-img">
+                            <div class="employee-img position-relative overflow-hidden">
                                 <img src="https://preview.colorlib.com/theme/archs/images/person_6.jpg" alt=""
                                     class="img-fluid">
-                                <div class="social-media">
+                                <div class="social-media position-absolute top-75 start-0 w-100 min-vw-auto d-flex justify-content-center gap-3 p-2 px-0">
                                     <a href="https://www.facebook.com" target="_blank" rel="noopener" title="facebook">
                                         <i class="fab fa-facebook-f"></i>
                                     </a>
@@ -351,7 +351,7 @@
                         <div class="employee-info mt-3">
                             <h6>Emely Hopson</h6>
                             <span class="employee-expertise">Designer</span>
-                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum excepturi corporis
+                            <p class="mt-2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum excepturi corporis
                                 qui
                                 doloribus perspiciatis ipsa modi accusantium repellat.</p>
                         </div>
@@ -362,7 +362,7 @@
 
         <!--plan container-->
         <section class="container price-container" id="price">
-            <div class="price-intro top">
+            <div class="price-intro text-center top">
                 <span class="content-title">
                     Pricing
                 </span>
@@ -373,11 +373,11 @@
             </div>
             <div class="row mt-3">
                 <div class="col-lg-4 col-sm-6 mt-5 left">
-                    <div class="price-card standard">
+                    <div class="price-card text-center position-relative p-5 px-5  standard">
                         <h3>Starter</h3>
-                        <h2><span>$</span><span>30</span><span>/year</span></h2>
+                        <h2><sup>$</sup>30<span style="font-size: .8rem;">/year</span></h2>
                         <p>* Billed annualy or $10 per month</p>
-                        <ul class="check-list">
+                        <ul class="check-list list-unstyled">
                             <li>Max 5 users
                             </li>
                             <li>29 local security
@@ -393,11 +393,11 @@
                     </div>
                 </div>
                 <div class="col-lg-4 col-sm-6 mt-5 bottom">
-                    <div class="price-card professional">
+                    <div class="price-card text-center position-relative p-5 px-5 professional">
                         <h3>Professional</h3>
-                        <h2><span>$</span><span>72</span><span>/year</span></h2>
+                        <h2><sup>$</sup>72<span style="font-size: .8rem;">/year</span></h2>
                         <p>* Billed annualy or $10 per month</p>
-                        <ul class="check-list">
+                        <ul class="check-list list-unstyled">
                             <li>Max 5 users
                             </li>
                             <li>29 local security
@@ -413,11 +413,11 @@
                     </div>
                 </div>
                 <div class="col-lg-4 col-sm-6 mt-5 right">
-                    <div class="price-card enterprise">
+                    <div class="price-card text-center position-relative p-5 px-5 enterprise">
                         <h3>Enterprise</h3>
-                        <h2><span>$</span><span>130</span><span>/year</span></h2>
+                        <h2><sup>$</sup>130<span style="font-size: .8rem;">/year</span></h2>
                         <p>* Billed annualy or $10 per month</p>
-                        <ul class="check-list">
+                        <ul class="check-list list-unstyled">
                             <li>Max 5 users
                             </li>
                             <li>29 local security
@@ -547,7 +547,7 @@
 
         <!--project container-->
         <section class="container project-container" id="project">
-            <div class="project-intro top">
+            <div class="project-intro text-center top">
                 <span class="content-title">Awesome Projects
                 </span>
                 <h3>Our Projects
@@ -558,7 +558,7 @@
             </div>
             <div class="row">
                 <div class="col-lg-4 col-sm-6 mt-5 left">
-                    <div class="project-img">
+                    <div class="project-img overflow-hidden">
                         <img src="https://preview.colorlib.com/theme/archs/images/img_1.jpg" alt="" class="img-fluid">
                     </div>
                     <div class="project-info mt-4">
@@ -567,7 +567,7 @@
                     </div>
                 </div>
                 <div class="col-lg-4 col-sm-6 mt-5 top">
-                    <div class="project-img">
+                    <div class="project-img overflow-hidden">
                         <img src="https://preview.colorlib.com/theme/archs/images/img_2.jpg" alt="" class="img-fluid">
                     </div>
                     <div class="project-info mt-4">
@@ -576,7 +576,7 @@
                     </div>
                 </div>
                 <div class="col-lg-4 col-sm-6 mt-5 right">
-                    <div class="project-img">
+                    <div class="project-img overflow-hidden">
                         <img src="https://preview.colorlib.com/theme/archs/images/img_3.jpg" alt="" class="img-fluid">
                     </div>
                     <div class="project-info mt-4">
@@ -585,7 +585,7 @@
                     </div>
                 </div>
                 <div class="col-lg-4 col-sm-6 mt-5 left">
-                    <div class="project-img">
+                    <div class="project-img overflow-hidden">
                         <img src="https://preview.colorlib.com/theme/archs/images/img_4.jpg" alt="" class="img-fluid">
                     </div>
                     <div class="project-info mt-4">
@@ -594,7 +594,7 @@
                     </div>
                 </div>
                 <div class="col-lg-4 col-sm-6 mt-5 bottom">
-                    <div class="project-img">
+                    <div class="project-img overflow-hidden">
                         <img src="https://preview.colorlib.com/theme/archs/images/img_5.jpg" alt="" class="img-fluid">
                     </div>
                     <div class="project-info mt-4">
@@ -603,7 +603,7 @@
                     </div>
                 </div>
                 <div class="col-lg-4 col-sm-6 mt-5 right">
-                    <div class="project-img">
+                    <div class="project-img overflow-hidden">
                         <img src="https://preview.colorlib.com/theme/archs/images/img_1.jpg" alt="" class="img-fluid">
                     </div>
                     <div class="project-info mt-4">
@@ -616,7 +616,7 @@
 
         <!--news container-->
         <section class="container news-container" id="news">
-            <div class="news-intro top">
+            <div class="news-intro text-center top">
                 <span class="content-title">News & Update
                 </span>
                 <h3>Our Blog Posts
@@ -624,7 +624,7 @@
             </div>
             <div class="row">
                 <div class="col-lg-4 col-sm-6 mt-5 left">
-                    <div class="blog-img">
+                    <div class="blog-img overflow-hidden">
                         <img src="https://preview.colorlib.com/theme/archs/images/img_1.jpg" alt="" class="img-fluid">
                     </div>
                     <div class="blog-info mt-4">
@@ -633,7 +633,7 @@
                     </div>
                 </div>
                 <div class="col-lg-4 col-sm-6 mt-5 bottom">
-                    <div class="blog-img">
+                    <div class="blog-img overflow-hidden">
                         <img src="https://preview.colorlib.com/theme/archs/images/img_2.jpg" alt="" class="img-fluid">
                     </div>
                     <div class="blog-info mt-4">
@@ -642,7 +642,7 @@
                     </div>
                 </div>
                 <div class="col-lg-4 col-sm-6 mt-5 right">
-                    <div class="blog-img">
+                    <div class="blog-img overflow-hidden">
                         <img src="https://preview.colorlib.com/theme/archs/images/img_3.jpg" alt="" class="img-fluid">
                     </div>
                     <div class="blog-info mt-4">
@@ -651,12 +651,12 @@
                     </div>
                 </div>
             </div>
-            <button class="btn">View All Posts</button>
+            <button class="btn d-flex justify-content-center align-items-center w-auto p-2 px-5 mx-auto min-vw-auto mt-5 rounded-3 text-light">View All Posts</button>
         </section>
 
         <!--service ontainer-->
         <section class="container service-container" id="service">
-            <div class="service-intro top">
+            <div class="service-intro text-center top">
                 <span class="content-title">Awesome Projects
                 </span>
                 <h3>Our Projects
@@ -667,7 +667,7 @@
             </div>
             <div class="row">
                 <div class="col-lg-4 col-sm-6 mt-5 left">
-                    <div class="service-wrapper">
+                    <div class="service-wrapper d-flex justify-content-between align-items-center gap-3">
                         <div class="service-img">
                             <img width="80" height="80" src="https://img.icons8.com/dotty/80/wc.png" alt="wc" />
                         </div>
@@ -750,8 +750,8 @@
         </section>
 
         <!--contact us container-->
-        <section class="container-fluid contact-container" id="contact">
-            <div class="contact-intro top">
+        <section class="container-fluid contact-container mt-4 p-3 px-3" id="contact">
+            <div class="contact-intro text-center top">
                 <span class="content-title">Get In Touch
                 </span>
                 <h3>Contact Us
@@ -763,12 +763,12 @@
             <div class="row">
                 <div class="col-lg-6 col-sm-12 left">
                     <div class="map mt-5">
-                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d17108.17334869757!2d18.065007504655842!3d59.31226840684534!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x465f77ef91a9837f%3A0x84770f0284c7055b!2sStockholms%20s%C3%B6dra!5e0!3m2!1sen!2sse!4v1756330375334!5m2!1sen!2sse" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <iframe class="w-100" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d17108.17334869757!2d18.065007504655842!3d59.31226840684534!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x465f77ef91a9837f%3A0x84770f0284c7055b!2sStockholms%20s%C3%B6dra!5e0!3m2!1sen!2sse!4v1756330375334!5m2!1sen!2sse" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                     </div>
                 </div>
                 <div class="col-lg-6 col-sm-12 mt-4 right">
-                    <div class="form-container">
-                        <form action="hello/" method="post">
+                    <div class="form-container w-100 mx-auto mt-3 p-3 rounded-3">
+                        <form action="hello/" class="d-flex flex-column" method="post">
                             <label for="fullname">Full Name</label>
                             <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required>
         
@@ -779,7 +779,7 @@
                             <textarea name="message" id="message" cols="30" rows="5" placeholder="Write your message..."
                                 required></textarea>
         
-                            <button type="submit" class="btn">Send Message</button>
+                            <button type="submit" class="btn text-light p-3 w-50 rounded-3">Send Message</button>
                         </form>
                     </div>
                 </div>
@@ -791,12 +791,12 @@
         <div class="container top">
             <div class="row">
                 <div class="col-lg-4 col-sm-6 mt-5 left">
-                    <div class="contact-section">
+                    <div class="contact-section d-flex flex-column">
                         <h5>Contact Us</h5>
                         <br>
-                        <a><i class="fa-solid fa-location-dot"></i> Address: 1234 Street Name, City, State, 12345</a>
-                        <a href="tel:1234567890"><i class="fa-solid fa-phone"></i> Phone: (123) 456-7890</a>
-                        <a href="mailto:contact@site.com"><i class="fa-solid fa-envelope"></i> Email: contact@site.com</a>
+                        <a class="text-decoration-none text-dark mb-3 d-flex align-items-center gap-3"><i class="fa-solid fa-location-dot"></i> Address: 1234 Street Name, City, State, 12345</a>
+                        <a class="text-decoration-none text-dark mb-3 d-flex align-items-center gap-3" href="tel:1234567890"><i class="fa-solid fa-phone"></i> Phone: (123) 456-7890</a>
+                        <a class="text-decoration-none text-dark mb-3 d-flex align-items-center gap-3" href="mailto:contact@site.com"><i class="fa-solid fa-envelope"></i> Email: contact@site.com</a>
                     </div>
                     <br><br><br>
                     <div class="opening">
@@ -814,7 +814,7 @@
                             <p>Activello is a good option. It has a slider built into that displays the featured image in the slider.</p>
                             <a href="https://buff.ly/2zaSfAQ">https://buff.ly/2zaSfAQ</a>
                             <br><br>
-                            <span class="twitter-date">21 Dec 2017</span>
+                            <span class="twitter-date opacity-50">21 Dec 2017</span>
                         </div>
                         <br>
                         <div class="twitter-post-item-2 mt-3">
@@ -822,14 +822,14 @@
                             <p>Activello is a good option. It has a slider built into that displays the featured image in the slider.</p>
                             <a href="https://buff.ly/2zaSfAQ">https://buff.ly/2zaSfAQ</a>
                             <br><br>
-                            <span class="twitter-date">21 Dec 2017</span>
+                            <span class="twitter-date opacity-50">21 Dec 2017</span>
                         </div>
                     </div>
                 </div>
                 <div class="col-lg-4 col-sm-6 mt-5 right">
                     <h5>Follow Us</h5>
-                    <div class="footer-down">
-                        <div class="footer-media">
+                    <div class="footer-down mt-4">
+                        <div class="footer-media d-flex align-items-center gap-3 flex-wrap">
                             <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
                             <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
                             <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
@@ -838,7 +838,7 @@
                 </div>
             </div>
         </div>
-        <div class="footer-text text-end right">
+        <div class="footer-text text-center mt-5 right">
             <p>&copy; 2023 Archs. All rights reserved.</p>
         </div>
     </footer>
